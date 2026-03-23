@@ -185,7 +185,7 @@ const translations = {
         title: 'القرآن الكريم',
         subtitle: 'اختر السورة',
         back: 'العودة',
-        footer: 'اقرأ القرآن الكريم بخشوع',
+        footer: 'تطبيق مساعدك الأمين في تتبع القرآن الكريم أثناء الصلاة',
         surahs: {
             fatiha: 'سورة الفاتحة',
             nas: 'سورة الناس',
@@ -197,7 +197,7 @@ const translations = {
         title: 'The Holy Quran',
         subtitle: 'Select - a - surah',
         back: 'Back',
-        footer: 'Read the Holy Quran with reverence',
+        footer: 'Your Trustworthy Helper App to Follow the Quran During Prayer',
         surahs: {
             fatiha: 'Al-Fatiha',
             nas: 'An-Nas',
