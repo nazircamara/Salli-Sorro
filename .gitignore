@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.gradle
+.gradle/
+local.properties
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+build/
+android/app/build/
+android/.gradle/
+*.apk
+build_output.txt
+Salli Sorro/
+.env
+.env.local

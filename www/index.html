@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#cbb48a">
+    <title>القرآن الكريم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-switcher" style="text-align:left; padding: 12px 20px 0 20px; max-width:760px; margin:auto;">
+        <button id="lang-ar" class="lang-btn" onclick="setLanguage('ar')">العربية</button>
+        <button id="lang-en" class="lang-btn" onclick="setLanguage('en')">English</button>
+    </div>
+    <main class="app">
+        <section id="surah-list" class="surah-list">
+            <h1 class="page-title">القرآن الكريم</h1>
+            <p class="page-subtitle">اختر سورة لعرض صفحة المصحف.</p>
+            <div class="surah-grid">
+                <button class="surah-btn" onclick="openSurah('fatiha')">سورة الفاتحة</button>
+                <button class="surah-btn" onclick="openSurah('nas')">سورة الناس</button>
+                <button class="surah-btn" onclick="openSurah('falaq')">سورة الفلق</button>
+                <button class="surah-btn" onclick="openSurah('ikhlas')">سورة الإخلاص</button>
+            </div>
+        </section>
+
+        <section id="surah-view" class="surah-view hidden">
+            <button class="back-btn" onclick="goHome()">العودة</button>
+            <div id="surah-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    <!-- Meaningful Footer -->
+    <footer style="width:100%;text-align:center;padding:20px 15px 15px 15px;font-size:13px;color:#666;border-top:1px solid #eee;margin-top:30px;">
+        <p id="footer-text" style="margin:5px 0;">اقرأ القرآن الكريم بخشوع</p>
+    </footer>
+</body>
+</html>
